@@ -1,0 +1,98 @@
+<style>
+
+	table, th, td {
+  		border: 1px solid black;
+  		border-collapse: collapse;
+			}
+         body {
+    		background-color: #f4f4f9; 
+    		color: #333;
+    		margin: 0;
+    		padding: 20px;
+		}
+         h2 {
+                color: #0066cc; 
+		font-family: 'Times New Roman', serif;
+                text-align: center;
+                }
+     
+
+	section {
+    		background-color: #ffffff; 
+    		padding: 20px;
+    		margin-bottom: 30px;
+    		border-radius: 8px; 
+    		box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+	}
+
+
+            p {
+                color: #000099;
+                font-family: Arial, sans-serif;
+		text-align: center;
+            }
+            
+            img {
+                border: 3px solid #0066cc; 
+                border-radius: 10px;
+		display: block;
+  		margin-left: auto;
+  		margin-right: auto;
+		opacity: 0.9; 
+    		transition: opacity 0.3s ease-in-out;
+
+		}
+	img:hover {
+    opacity: 1.0;
+	}
+
+	#titlu-monitorizare {
+   	cursor: pointer;
+   	 text-decoration: underline;
+	}
+
+
+
+	.ascuns {
+    	display: none !important; 
+	}
+
+	#slideshow-container {
+    	position: relative;
+    	max-width: 600px; 
+    	margin: auto;
+	}
+            table {
+                width: 80%;
+                border-collapse: collapse; 
+                margin-top: 20px; 
+                border: 1px solid #ddd;
+		margin: auto; 
+		border-radius: 15px;
+  
+            }
+
+	.container {
+  	text-align: center; 
+		}
+	.myUL {
+  		display: inline-block; 
+  		text-align: left;    
+		}
+
+            th, td {
+                padding: 12px; 
+                text-align: left; 
+                border-bottom: 1px solid #ddd; 
+            }
+
+            th {
+                background-color: #0066cc; 
+                color: white; 
+            }
+
+            tr:nth-child(even) {
+                background-color: #f2f2f2;
+            }
+
+        </style>
